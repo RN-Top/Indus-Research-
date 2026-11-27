@@ -1,0 +1,27 @@
+{
+  "id": "numeral_base_P23c_fuls_2026-11-27",
+  "supersedes": "numeral_base_P23b_fuls_2026-11-27.json: same design, but its sign set came from the scouting list, which omitted G36 and G37 and said G34 had no drawing. Superseded before any Indus text was entered. P23b is not run.",
+  "status": "Written and hashed before any Indus text was entered or any comparison was run.",
+  "question": "Does the Indus stroke-numeral system share a base structure (decimal, vigesimal, quinary, or other) with one language family more than with others?",
+  "languages": {
+    "Dravidian": "numeralbank/numerals cldf, Dravidian (62 languages); plus numeralbank/sand Dravidian (10 languages); CC BY 4.0",
+    "Indo-Aryan": "numeralbank/sand, Indo-Aryan (30 languages), CC BY 4.0",
+    "Austroasiatic": "numeralbank/numerals cldf, Austroasiatic (165 languages), CC BY 4.0",
+    "Semitic": "numeralbank/numerals cldf, Afro-Asiatic subset: Hebrew, Aramaic dialects, Arabic varieties, Amharic, Maltese (CC BY 4.0)"
+  },
+  "indus_side": {
+    "source": "Fuls, Corpus of Indus Inscriptions [I] (2022; 2nd ed. 2023), sign codes only, entered by hand from the author's own copy.",
+    "permission": "Andreas Fuls, email of 27 Nov 2026: 'yes, you can train an AI model.' Aim stated by Erin in reply of 27 Nov 2026 (8:36 AM): test structure in the sign codes against numeral or language-family patterns, in a pre-registered test; no readings produced; kept on own systems; codes and model not published without asking first.",
+    "not_used": "Sign images. ICIT data (metadata-only under the 3 Nov amendment). RMRL site texts.",
+    "sign_set": "Stroke signs as shown in Fuls, Corpus of Indus Inscriptions, Table 2.6 (pp. 22-23): G1-G7; G13-G19; G27-G29; G31-G37; G55. Excluded: G12 and G56 (drawings not read with confidence from the page image). Values are not used by this test; only sign identity is.",
+    "selection_rule": "Enter only texts whose sign sequence consists entirely of signs in sign_set.",
+    "holdout_rule": "Enter only texts NOT in the exploration set used by results/number_system_scouting.md (1,523 texts). The exclusion list of IDs must be written into results/ before any text is entered. If that list cannot be made, the test is void.",
+    "entry_procedure": "Each text is entered once, by hand, as its codes exactly as printed, with its Fuls entry number. No text is edited or re-read after entry. Entry count logged before coding.",
+    "expected_count": "Not known in advance. Reported as found."
+  },
+  "statistic": "Base type for each language, coded from its number words for 1-10 and 10, 20, 100, using a fixed rule written before the coding. For Indus: base implied by the stroke sequence and any composite sign for 10.",
+  "null": "Shuffled base labels across languages within each family (1,000 draws). A family match counts only if its observed match rate is above the 95th percentile of the shuffled rate.",
+  "falsifier": "Indus base agrees with no family above the null, or the Indus side cannot be coded from the entered texts (stroke numerals only up to 7 may not determine a base). Either result is reported as inconclusive or negative.",
+  "controls": "Coverage imbalance: Austroasiatic and Afro-Asiatic have more languages than Indo-Aryan. Use equal-sized random subsamples of 10 languages per family. Report the family sizes.",
+  "order_of_work": "1) Write and hash this file. 2) Write the exclusion ID list to results/. 3) Code the language side. 4) Enter the Indus texts by hand. 5) Code the Indus base. 6) Run the null and controls. No step is re-ordered."
+}
