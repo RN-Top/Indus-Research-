@@ -1,0 +1,24 @@
+{
+  "id": "numeral_base_P23_manual_2026-11-26",
+  "supersedes": "numeral_base_P23_2026-11-07.json (its Indus source was unconfirmed; this version fixes the source before any Indus numeral is entered)",
+  "status": "Written and hashed before any Indus numeral was entered or any comparison was run.",
+  "question": "Does the Indus stroke-numeral system share a base structure (decimal, vigesimal, quinary, or other) with one language family more than with others?",
+  "languages": {
+    "Dravidian": "numeralbank/numerals cldf, Dravidian (62 languages); plus numeralbank/sand Dravidian (10 languages); CC BY 4.0",
+    "Indo-Aryan": "numeralbank/sand, Indo-Aryan (30 languages), CC BY 4.0",
+    "Austroasiatic": "numeralbank/numerals cldf, Austroasiatic (165 languages), CC BY 4.0",
+    "Semitic": "numeralbank/numerals cldf, Afro-Asiatic subset: Hebrew, Aramaic dialects, Arabic varieties, Amharic, Maltese (CC BY 4.0)"
+  },
+  "indus_side": {
+    "source": "Manual entry from the Indus Script Web Application (IM77/IDF80) at https://indusscript.in, Roja Muthiah Research Library, Indus Research Centre. Permitted by RMRL (email, 24 Nov 2026) for research use as manual entry into a table, with the required citation: Mahadevan, Iravatham & Roja Muthiah Research Library (2021), The Indus Script Web Application (IM77/IDF80), https://indusscript.in.",
+    "not_permitted": "No machine-readable export is available from RMRL. No bulk download is used. ICIT is metadata-only and excluded.",
+    "selection_rule": "Enter only texts whose sign sequence consists only of stroke signs, as the site's own sign data identifies them. The sign set is fixed here: the single-stroke and multi-stroke numeral signs listed on the site's sign table, copied as shown. If the site does not give a sign table from which this set can be read, this test is void and is reported as not run.",
+    "entry_procedure": "Each text is entered once, by hand, as its sign sequence exactly as shown on the site, with its site reference. No text is edited or re-read after entry. Entry is logged with date and count before coding.",
+    "expected_count": "Not known in advance. Reported as found."
+  },
+  "statistic": "Base type for each language, coded from its number words for 1-10 and 10, 20, 100, using a fixed rule written before the coding. For Indus: base implied by the stroke sequence and any composite sign for 10.",
+  "null": "Shuffled base labels across languages within each family (1,000 draws). A family match counts only if its observed match rate is above the 95th percentile of the shuffled rate.",
+  "falsifier": "Indus base agrees with no family above the null, or the Indus side cannot be coded from the entered texts (stroke numerals only up to 7 may not determine a base). Either result is reported as inconclusive or negative.",
+  "controls": "Coverage imbalance: Austroasiatic and Afro-Asiatic have more languages than Indo-Aryan. Use equal-sized random subsamples of 10 languages per family. Report the family sizes.",
+  "order_of_work": "1) Write and hash this file. 2) Code the language side from numeralbank and SAND. 3) Enter the Indus texts by hand. 4) Code the Indus base. 5) Run the null and controls. No step is re-ordered."
+}
