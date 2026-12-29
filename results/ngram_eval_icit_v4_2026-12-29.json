@@ -1,0 +1,18 @@
+{
+  "source": "data/icit_merged_paragorth/merged-corpus-canonical.json (internal research only)",
+  "model": "interpolated trigram, weights fixed a priori",
+  "weights": [
+    0.1,
+    0.3,
+    0.6
+  ],
+  "train_texts": 3642,
+  "holdout_texts": 815,
+  "holdout_tokens": 3945,
+  "codes": 684,
+  "smoothing_k": 0.1,
+  "seed": 20261229,
+  "real_order_ppl": 42.24,
+  "within_text_shuffled_order_ppl": 93.39,
+  "uniform_baseline_ppl": 684
+}

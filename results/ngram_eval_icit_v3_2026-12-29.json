@@ -1,0 +1,9 @@
+{
+  "source": "data/icit_merged_paragorth/merged-corpus-canonical.json (internal research only)",
+  "holdout_texts": 815,
+  "codes": 684,
+  "seed": 20261229,
+  "real_order_ppl": 37.75,
+  "within_text_shuffled_order_ppl": 90.32,
+  "uniform_baseline_ppl": 684
+}
